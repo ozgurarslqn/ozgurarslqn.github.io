@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Patidoku — kedili mantık bulmacası</title>
-<meta name="description" content="Her satır, sütun ve renkte bir kedi; kediler çaprazda bile değmez. Kendi patinle oyna!">
+<title>Patidoku — patili mantık bulmacası</title>
+<meta name="description" content="Kedin, köpeğin ya da sevdiklerinle oynadığın mantık bulmacası. Her satır, sütun ve renkte bir pati; patiler çaprazda bile değmez.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ozgurarslqn.github.io/patidoku/">
 <meta property="og:title" content="Patidoku 🐾">
-<meta property="og:description" content="Kedili mantık bulmacası. Kendi patinle oyna! / A cozy cat logic puzzle.">
+<meta property="og:description" content="Kedin, köpeğin… kendi patinle oyna! / A cozy logic puzzle with your own pet.">
 <meta property="og:image" content="https://ozgurarslqn.github.io/patidoku/og.png">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
@@ -50,15 +50,15 @@ if (android && PLAY_LIVE) location.replace(PLAY);
 else if (ios && APPSTORE) location.replace(APPSTORE);
 
 var L = {
-  tr: ['Kedili mantık bulmacası: her satır, sütun ve renkte bir kedi; kediler çaprazda bile değmez. Kendi patinle oyna!', 'Yakında Google Play ve App Store\'da!', 'Google Play\'den indir', 'App Store\'dan indir'],
-  en: ['A cozy cat logic puzzle: one cat in every row, column and color — cats never touch, not even diagonally. Play with your own pet!', 'Coming soon to Google Play and the App Store!', 'Get it on Google Play', 'Download on the App Store'],
-  de: ['Ein gemütliches Katzen-Logikrätsel: eine Katze pro Zeile, Spalte und Farbe – Katzen berühren sich nie, auch nicht diagonal. Spiel mit deinem eigenen Haustier!', 'Bald bei Google Play und im App Store!', 'Bei Google Play laden', 'Im App Store laden'],
-  es: ['Un acogedor puzle lógico de gatos: un gato en cada fila, columna y color; los gatos nunca se tocan, ni en diagonal. ¡Juega con tu propia mascota!', '¡Pronto en Google Play y App Store!', 'Descárgalo en Google Play', 'Descárgalo en App Store'],
-  pt: ['Um quebra-cabeça lógico de gatos: um gato em cada linha, coluna e cor — os gatos nunca se tocam, nem na diagonal. Jogue com seu próprio pet!', 'Em breve no Google Play e na App Store!', 'Baixe no Google Play', 'Baixe na App Store'],
-  fr: ['Un puzzle logique douillet avec des chats : un chat par ligne, colonne et couleur — les chats ne se touchent jamais, même en diagonale. Joue avec ton propre animal !', 'Bientôt sur Google Play et l\'App Store !', 'Disponible sur Google Play', 'Télécharger dans l\'App Store'],
-  it: ['Un rompicapo logico con i gatti: un gatto in ogni riga, colonna e colore — i gatti non si toccano mai, nemmeno in diagonale. Gioca con il tuo animale!', 'Presto su Google Play e App Store!', 'Scarica da Google Play', 'Scarica dall\'App Store'],
-  ja: ['猫のロジックパズル：どの行・列・色にも猫は1匹、猫どうしは斜めでも触れません。あなたのペットと遊ぼう！', 'Google Play と App Store に近日登場！', 'Google Play で入手', 'App Store からダウンロード'],
-  ko: ['고양이 논리 퍼즐: 모든 행·열·색에 고양이 한 마리, 고양이끼리는 대각선으로도 닿지 않아요. 내 반려동물과 함께 플레이하세요!', 'Google Play와 App Store에 곧 출시!', 'Google Play에서 받기', 'App Store에서 다운로드']
+  tr: ['Kedinin, köpeğinin ya da sevdiklerinin fotoğrafıyla oynadığın mantık bulmacası: her satır, sütun ve renkte bir pati; patiler çaprazda bile değmez.', 'Yakında Google Play ve App Store\'da!', 'Google Play\'den indir', 'App Store\'dan indir'],
+  en: ['A cozy logic puzzle you play with photos of your own cat, dog or loved ones: one pet in every row, column and color — they never touch, not even diagonally.', 'Coming soon to Google Play and the App Store!', 'Get it on Google Play', 'Download on the App Store'],
+  de: ['Ein gemütliches Logikrätsel mit Fotos deiner Katze, deines Hundes oder deiner Liebsten: ein Liebling pro Zeile, Spalte und Farbe – sie berühren sich nie, auch nicht diagonal.', 'Bald bei Google Play und im App Store!', 'Bei Google Play laden', 'Im App Store laden'],
+  es: ['Un acogedor puzle lógico con fotos de tu gato, tu perro o tus seres queridos: una mascota en cada fila, columna y color; nunca se tocan, ni en diagonal.', '¡Pronto en Google Play y App Store!', 'Descárgalo en Google Play', 'Descárgalo en App Store'],
+  pt: ['Um quebra-cabeça lógico com fotos do seu gato, cachorro ou de quem você ama: um pet em cada linha, coluna e cor — eles nunca se tocam, nem na diagonal.', 'Em breve no Google Play e na App Store!', 'Baixe no Google Play', 'Baixe na App Store'],
+  fr: ['Un puzzle logique douillet avec les photos de ton chat, ton chien ou tes proches : un compagnon par ligne, colonne et couleur — ils ne se touchent jamais, même en diagonale.', 'Bientôt sur Google Play et l\'App Store !', 'Disponible sur Google Play', 'Télécharger dans l\'App Store'],
+  it: ['Un rompicapo logico con le foto del tuo gatto, del tuo cane o dei tuoi cari: un animale in ogni riga, colonna e colore — non si toccano mai, nemmeno in diagonale.', 'Presto su Google Play e App Store!', 'Scarica da Google Play', 'Scarica dall\'App Store'],
+  ja: ['うちの猫や犬、大切な人の写真で遊ぶロジックパズル：どの行・列・色にもペットは1匹、斜めでも触れ合いません。', 'Google Play と App Store に近日登場！', 'Google Play で入手', 'App Store からダウンロード'],
+  ko: ['내 고양이, 강아지, 소중한 사람의 사진으로 즐기는 논리 퍼즐: 모든 행·열·색에 반려동물 한 마리, 대각선으로도 닿지 않아요.', 'Google Play와 App Store에 곧 출시!', 'Google Play에서 받기', 'App Store에서 다운로드']
 };
 var lang = (navigator.language || 'en').slice(0, 2).toLowerCase();
 var T = L[lang] || L.en;
