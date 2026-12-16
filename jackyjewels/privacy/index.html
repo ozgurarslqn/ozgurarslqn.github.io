@@ -12,7 +12,7 @@ a{color:#1d4fa8}.muted{color:#5a6380;font-size:.92em}hr{border:0;border-top:1px 
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="muted">Jacky Jewels · Last updated: 13 December 2026 · <a href="#tr">Türkçe</a> · <a href="../terms/">Terms of Use</a></p>
+<p class="muted">Jacky Jewels · Last updated: 17 December 2026 · <a href="#tr">Türkçe</a> · <a href="../terms/">Terms of Use</a></p>
 
 <p>Jacky Jewels ("the game", "we") is a block puzzle game. This policy explains what data the game uses and why.
 We do not ask you to create an account and we do not collect your name, email address or contacts.</p>
@@ -47,7 +47,8 @@ RevenueCat privacy policy: <a href="https://www.revenuecat.com/privacy">revenuec
 <p>The mobile app uses Google Analytics for Firebase to collect anonymous usage statistics (for example levels
 started and finished, scores, which features are used, and error reports with the error text and code location) plus
 basic device information (device model, operating system version, country, app version). This helps us fix bugs and
-improve the game. The advertising ID (IDFA on iOS, Android advertising ID) is <b>not</b> collected for analytics, and
+improve the game. If the app crashes, Firebase Crashlytics sends an anonymous crash report (stack trace, device
+model, OS and app version) so we can fix the crash. The advertising ID (IDFA on iOS, Android advertising ID) is <b>not</b> collected for analytics, and
 analytics data is not used for ad personalization. We never send your name, email address or any other personal
 information. The web version does not use analytics.
 Google Privacy Policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
@@ -60,6 +61,16 @@ the <b>avatar</b> you pick from the game's built-in pictures, and your <b>league
 points are <b>public</b> to the other players in your group. No photo, email address or contact is collected, and no free text is sent. You can tap another player's row to hide that player or report the nickname; a report sends only the reported player's anonymous league code. A nickname reported by three players is reset and locked. Abuse reports: esselsystem@gmail.com. The league is not
 available in the web portal versions. Cloudflare Privacy Policy:
 <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></p>
+
+<h3>Cloud save</h3>
+<p>To keep your progress if you change or reset your phone, the mobile app backs up your <b>game progress</b> (levels,
+stars, coins, islands, achievements, settings such as sound and music, your league nickname and avatar) to the same
+Cloudflare server, under a <b>random 8-character code</b> created by the server. There is no account, and no name, email
+or phone number is sent. Your device keeps a random secret key; the server stores only a hash of it. Anyone who knows your
+code can load that progress onto another device, so share it only with yourself. Restoring with the code moves the code to
+the new device. Purchases are not part of the backup (use "Restore purchases"). To limit abuse, the server keeps a
+one-way hash of your IP address for at most 24 hours. To delete a backup, email esselsystem@gmail.com with your code.
+Not available in the web portal versions.</p>
 
 <h2>6. Children</h2>
 <p>The game is not directed at children under 13 and we do not knowingly collect personal data from children under 13.
@@ -80,7 +91,7 @@ your league nickname. You can always contact us.</p>
 <hr>
 
 <h1 id="tr">Gizlilik Politikası</h1>
-<p class="muted">Jacky Jewels · Son güncelleme: 13 Aralık 2026 · <a href="../terms/#tr">Kullanım Koşulları</a></p>
+<p class="muted">Jacky Jewels · Son güncelleme: 17 Aralık 2026 · <a href="../terms/#tr">Kullanım Koşulları</a></p>
 
 <p>Jacky Jewels bir blok bulmaca oyunudur. Hesap açmanı istemeyiz; adını, e-posta adresini ya da rehberini toplamayız.</p>
 
@@ -109,7 +120,8 @@ kullanıcı kimliği, satın alma makbuzu ve temel cihaz bilgisi alır.</p>
 <p>Mobil uygulama, anonim kullanım istatistikleri için Google Analytics for Firebase kullanır (örneğin başlanan ve
 bitirilen bölümler, skorlar, hangi özelliklerin kullanıldığı ve hata metni ile kod konumunu içeren hata raporları) ve
 temel cihaz bilgisi alır (cihaz modeli, işletim sistemi sürümü, ülke, uygulama sürümü). Bu, hataları düzeltmemize ve
-oyunu geliştirmemize yardım eder. Analitik için reklam kimliği (iOS'ta IDFA, Android reklam kimliği) <b>toplanmaz</b>
+oyunu geliştirmemize yardım eder. Uygulama çökerse Firebase Crashlytics anonim bir çökme raporu gönderir (hata yığını,
+cihaz modeli, işletim sistemi ve uygulama sürümü) ki çökmeyi düzeltebilelim. Analitik için reklam kimliği (iOS'ta IDFA, Android reklam kimliği) <b>toplanmaz</b>
 ve analitik verisi reklam kişiselleştirmesinde kullanılmaz. Adını, e-posta adresini ya da başka bir kişisel bilgini
 asla göndermeyiz. Web sürümü analitik kullanmaz.
 Google Gizlilik Politikası: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
@@ -121,6 +133,15 @@ sunucumuza (Cloudflare Worker ve Cloudflare D1 veritabanı) şunları gönderir:
 resimlerinden seçtiğin <b>avatar</b> ve <b>lig puanların</b>. Takma adın, avatarın ve puanların grubundaki diğer
 oyunculara <b>açık</b> olarak görünür. Fotoğraf, e-posta adresi ya da rehber bilgisi toplanmaz, serbest yazı gönderilmez. Başka bir oyuncunun satırına dokunarak onu gizleyebilir ya da takma adını bildirebilirsin; bildirimle sadece o oyuncunun anonim lig kodu gönderilir. Üç oyuncunun bildirdiği takma ad sıfırlanır ve kilitlenir. Kötüye kullanım bildirimi: esselsystem@gmail.com. Lig, web portalı sürümlerinde yoktur.
 Cloudflare Gizlilik Politikası: <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></p>
+
+<h3>Bulut kayıt</h3>
+<p>Telefonunu değiştirirsen ya da sıfırlarsan ilerlemen kaybolmasın diye mobil uygulama <b>oyun ilerlemeni</b> (bölümler,
+yıldızlar, altın, adalar, başarımlar, ses/müzik gibi ayarlar, lig takma adın ve avatarın) aynı Cloudflare sunucusuna, sunucunun
+ürettiği <b>8 karakterlik rastgele bir kodla</b> yedekler. Hesap yoktur; ad, e-posta ya da telefon numarası gönderilmez.
+Cihazın rastgele bir gizli anahtar tutar; sunucu yalnızca onun özetini saklar. Kodunu bilen herkes o ilerlemeyi başka bir
+cihaza yükleyebilir, bu yüzden kodu kimseyle paylaşma. Kodla geri yükleme, kodu yeni cihaza taşır. Satın almalar yedeğe girmez
+("Satın alımları geri yükle"yi kullan). Kötüye kullanımı sınırlamak için sunucu IP adresinin geri çevrilemez özetini en çok
+24 saat tutar. Yedeğin silinmesi için kodunla birlikte esselsystem@gmail.com adresine yaz. Web portalı sürümlerinde yoktur.</p>
 
 <h2>6. Çocuklar</h2>
 <p>Oyun 13 yaş altı çocuklara yönelik değildir; 13 yaş altından bilerek kişisel veri toplamayız.</p>
