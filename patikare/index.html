@@ -49,7 +49,8 @@ var APPSTORE = 'https://apps.apple.com/app/id6839671360'; // 2026-12-10 App Stor
 var CH = (location.search.match(/[?&]s=([a-z0-9-]{1,40})/i) || [])[1] ||
   (location.pathname.match(/\/indir\/([a-z0-9-]{1,40})\/?$/i) || [])[1] ||
   (/\/indir\//.test(location.pathname) ? 'web' : 'site');
-APPSTORE = APPSTORE + '?pt=129878997&ct=' + CH + '&mt=8';
+// 2026-12-18: özel ürün sayfası "Reklam - Faruk ve Kahve" Apple onaylı → tüm yönlendirmeler gerçek hayvanlı sete gider
+APPSTORE = APPSTORE + '?ppid=bd07519f-9b04-45fe-adfb-fd1ab1cbab5a&pt=129878997&ct=' + CH + '&mt=8';
 PLAY = PLAY + '&referrer=' + encodeURIComponent('utm_source=' + CH + '&utm_medium=social');
 
 var ua = navigator.userAgent || '';
