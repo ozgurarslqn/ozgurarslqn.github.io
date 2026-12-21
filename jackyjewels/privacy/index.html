@@ -12,21 +12,28 @@ a{color:#1d4fa8}.muted{color:#5a6380;font-size:.92em}hr{border:0;border-top:1px 
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="muted">Jacky Jewels · Last updated: 17 December 2026 · <a href="#tr">Türkçe</a> · <a href="../terms/">Terms of Use</a></p>
+<p class="muted">Jacky Jewels · Last updated: 21 December 2026 · <a href="#tr">Türkçe</a> · <a href="../terms/">Terms of Use</a></p>
 
-<p>Jacky Jewels ("the game", "we") is a block puzzle game. This policy explains what data the game uses and why.
-We do not ask you to create an account and we do not collect your name, email address or contacts.</p>
+<p>Jacky Jewels ("the game", "we") is a block puzzle game. This policy explains what data the game uses, why, who
+receives it and how long it is kept. We do not ask you to create an account and we do not collect your name, email
+address or contacts.</p>
+<p><b>Data controller:</b> Essel System (independent game developer), Türkiye ·
+<a href="mailto:esselsystem@gmail.com">esselsystem@gmail.com</a></p>
 
 <h2>1. Data stored on your device</h2>
-<p>Your progress (levels, stars, score records, built island structures), settings (language, vibration) and
-advertising counters (when the last ad was shown) are saved only on your device. They are not sent to us.
-If you uninstall the game, this data may be deleted.</p>
+<p>Your progress (levels, stars, coins, boosters, score records, built island structures, achievements, daily quests),
+settings (language, sound, music, vibration, reduced motion, colour-blind marks, reminders) and advertising counters
+(when the last ad was shown) are saved on your device. To prevent a purchase from being credited twice, the device also
+keeps the transaction IDs of purchases already credited; these IDs stay on your device and are not part of the cloud
+backup. Daily reminders (if you allow notifications) are scheduled locally on your device; no notification server is used.
+In the mobile app, your game progress is also backed up automatically to our server (see "Cloud save" below). If you
+uninstall the game, the data on your device may be deleted.</p>
 
 <h2>2. Advertising (Google AdMob)</h2>
 <p>The game shows ads through Google AdMob: optional rewarded videos (for example "+5 moves" or "Continue") and,
 after some levels, full-screen ads at natural breaks. There are no banner ads. To deliver and measure ads, Google may
 collect your device's advertising identifier, IP address, approximate location and information about ad
-interactions. Ads are limited to content suitable for general audiences.</p>
+interactions. Ads are limited to content suitable for general audiences (rating "G").</p>
 <ul>
 <li><b>Consent (EEA, UK, Switzerland):</b> on first launch a consent form from Google's User Messaging Platform (UMP)
 may appear. You can change your choice at any time in Settings → "Ad privacy options".</li>
@@ -38,37 +45,46 @@ with your advertising identifier.</li>
 · Google Privacy Policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
 
 <h2>3. In-app purchases (RevenueCat)</h2>
-<p>You can buy "Remove ads" (a one-time purchase). Payment is handled entirely by Apple App Store or Google Play; we never
-see your card details. We use RevenueCat to verify purchases and restore them on a new device. RevenueCat receives an
-anonymous app user ID, purchase receipts and basic device information.
-RevenueCat privacy policy: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></p>
+<p>You can buy: "Remove ads" (a one-time purchase); a starter pack offered once (1,000 coins and 3 of each booster);
+and coin packs of 500, 1,500 and 4,000 coins. Coins and boosters are in-game items only. Payment is handled entirely by
+Apple App Store or Google Play; we never see your card details. We use RevenueCat to verify purchases and restore them
+on a new device. RevenueCat receives a random app user ID (not your name or email), purchase receipts and basic device
+information. RevenueCat privacy policy: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></p>
 
-<h2>4. Analytics</h2>
-<p>The mobile app uses Google Analytics for Firebase to collect anonymous usage statistics (for example levels
-started and finished, scores, which features are used, and error reports with the error text and code location) plus
-basic device information (device model, operating system version, country, app version). This helps us fix bugs and
-improve the game. If the app crashes, Firebase Crashlytics sends an anonymous crash report (stack trace, device
-model, OS and app version) so we can fix the crash. The advertising ID (IDFA on iOS, Android advertising ID) is <b>not</b> collected for analytics, and
-analytics data is not used for ad personalization. We never send your name, email address or any other personal
-information. The web version does not use analytics.
+<h2>4. Analytics, crash reports and remote settings (Firebase)</h2>
+<p>The mobile app uses Google Analytics for Firebase to collect <b>pseudonymous</b> usage statistics, linked to a random
+app instance ID rather than to your identity (on iOS, Firebase may also use the vendor identifier, IDFV). Examples: levels
+started and finished, scores, which features are used, and error reports with the error text and code location, plus basic
+device information (device model, operating system version, country, app version). This helps us fix bugs and improve
+the game. If the app crashes, Firebase Crashlytics sends a pseudonymous crash report (stack trace, device model, OS and
+app version, a Crashlytics installation ID) so we can fix the crash. Firebase Remote Config downloads game tuning numbers
+(for example prices, rewards and ad spacing) so we can balance the game without an update; to do this it sends a Firebase
+Installations ID and basic app information. The advertising ID (IDFA on iOS, Android advertising ID) is <b>not</b>
+collected for analytics, and analytics data is not used for ad personalisation. We never send your name, email address
+or any other directly identifying information. The web version does not use analytics.
 Google Privacy Policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
 
-<h2>5. Weekly league</h2>
-<p>The mobile app has an optional weekly league where you compete with up to 30 other players. If you join, the
-game sends the following to our league server (a Cloudflare Worker with a Cloudflare D1 database): a <b>random ID</b>
-created on your device (not linked to your advertising ID, account or phone number), the <b>nickname</b> you pick from the game's built-in word list (an adjective and a name; you cannot type your own),
-the <b>avatar</b> you pick from the game's built-in pictures, and your <b>league points</b>. Your nickname, avatar and
-points are <b>public</b> to the other players in your group. No photo, email address or contact is collected, and no free text is sent. You can tap another player's row to hide that player or report the nickname; a report sends only the reported player's anonymous league code. A nickname reported by three players is reset and locked. Abuse reports: esselsystem@gmail.com. The league is not
-available in the web portal versions. Cloudflare Privacy Policy:
+<h2>5. League (daily race, weekly league, countries)</h2>
+<p>The mobile app has an optional league: a <b>daily race</b> in a group of 10 players (a new group every day), a
+<b>weekly league</b> in a group of up to 30 players, and a <b>country ranking</b>. If you join, the game sends the
+following to our league server (a Cloudflare Worker with a Cloudflare D1 database): a <b>random ID</b> created on your
+device (not linked to your advertising ID, account or phone number), the <b>nickname</b> you pick from the game's
+built-in word list (an adjective and a name; you cannot type your own), the <b>avatar</b> you pick from the game's
+built-in pictures, and your <b>league points</b>. Your nickname, avatar and points are <b>public</b> to the other players
+in your groups. No photo, email address or contact is collected, and no free text is sent. You can tap another player's
+row to hide that player or report the nickname; a report sends only the reported player's anonymous league code. A
+nickname reported by three players is reset and locked. Abuse reports: esselsystem@gmail.com. The league is not available
+in the web portal versions. Cloudflare Privacy Policy:
 <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></p>
 <p>Flag: next to your nickname the league shows a <b>country flag</b> taken from your device's region setting (for example
 "tr-TR" → Turkey). Only the two-letter country code is sent, and it is <b>public</b> to other players (daily race, weekly
-league and the country ranking). Your location and IP address are not used. You can turn the flag off in the league
-profile ("Show my flag").</p>
+league and the country ranking). We do not use your location, and the league does not store your IP address (Cloudflare,
+which runs the server, may see it in its technical logs to deliver and protect the service). You can turn the flag off in
+the league profile ("Show my flag").</p>
 
 <h3>Cloud save</h3>
-<p>To keep your progress if you change or reset your phone, the mobile app backs up your <b>game progress</b> (levels,
-stars, coins, islands, achievements, settings such as sound and music, your league nickname and avatar) to the same
+<p>To keep your progress if you change or reset your phone, the mobile app automatically backs up your <b>game progress</b>
+(levels, stars, coins, islands, achievements, settings such as sound and music, your league nickname and avatar) to the same
 Cloudflare server, under a <b>random 8-character code</b> created by the server. There is no account, and no name, email
 or phone number is sent. Your device keeps a random secret key; the server stores only a hash of it. Anyone who knows your
 code can load that progress onto another device, so share it only with yourself. Restoring with the code moves the code to
@@ -76,89 +92,175 @@ the new device. Purchases are not part of the backup (use "Restore purchases"). 
 one-way hash of your IP address for at most 24 hours. To delete your backup, tap Settings &gt; "Delete cloud save" in the game (this also turns automatic backup off), or email esselsystem@gmail.com with your code.
 Not available in the web portal versions.</p>
 
-<h2>6. Children</h2>
-<p>The game is not directed at children under 13 and we do not knowingly collect personal data from children under 13.
-If you believe a child has provided personal data, contact us and we will help remove it.</p>
+<h2>6. Purposes and legal bases</h2>
+<ul>
+<li><b>Performance of a contract</b> (providing the game you asked for): league, cloud save, purchases and restoring them.</li>
+<li><b>Legitimate interests</b> (a stable, secure and working game): crash reports, abuse and fraud prevention, basic
+analytics and remote settings.</li>
+<li><b>Consent</b>: personalised advertising and tracking (Google UMP consent form; App Tracking Transparency on iOS).
+You can withdraw consent at any time in Settings → "Ad privacy options" or in your device settings.</li>
+</ul>
 
-<h2>7. Your rights</h2>
-<p>Depending on where you live (for example under GDPR or KVKK), you may have the right to access, correct or delete
-your data and to object to processing. Apart from the league data above, we store no personal data on our servers;
-most other requests are handled by the providers above or by deleting the game. To delete your league data, email us
-your league nickname. You can always contact us.</p>
+<h2>7. Recipients and international transfers</h2>
+<p>We share data only with the service providers named above: Google (AdMob, Firebase), Cloudflare (league and cloud
+save server) and RevenueCat (purchases), plus Apple and Google as app stores and payment processors. Their servers are
+located in several countries, including the United States and the European Union, so your data may be transferred outside
+Türkiye or the EEA. These transfers rely on the providers' standard contractual clauses, as required by KVKK Article 9
+and the GDPR.</p>
 
-<h2>8. Changes</h2>
+<h2>8. Retention</h2>
+<ul>
+<li>Data on your device: until you delete the game or its data.</li>
+<li>Cloud backup: until you delete it (Settings → "Delete cloud save") or ask us to.</li>
+<li>IP address hash (cloud save abuse limit): at most 24 hours.</li>
+<li>Analytics (Firebase): at most 14 months.</li>
+<li>Crash reports (Crashlytics): 90 days.</li>
+<li>League profile and results: kept while you play; deleted on request.</li>
+</ul>
+
+<h2>9. Children</h2>
+<p>The game has a 4+ age rating in the app stores; this is a content rating (no violence or similar content). The game
+is made for a general audience and is not designed for or directed at children under 13. Ads are limited to content
+suitable for general audiences ("G"). We do not knowingly collect personal data from children under 13. If you are a
+parent and believe your child has provided personal data, contact us and we will help remove it.</p>
+
+<h2>10. Your rights</h2>
+<p>Depending on where you live (for example under the GDPR or KVKK), you have the right to access your data, correct it,
+delete it, object to its processing, receive it in a portable format and withdraw your consent at any time. Most data on
+our servers is your cloud backup and your league profile. To delete your cloud backup, use Settings → "Delete cloud save".
+To delete your league data, open Settings → "Support" in the game and send the email: it includes your anonymous league code so we can find and delete your profile. Requests about ads,
+analytics or purchases can also be made to the providers above. You also have the right to complain to a supervisory
+authority: in Türkiye, the Personal Data Protection Authority (Kişisel Verileri Koruma Kurulu); in the EU, the data
+protection authority of your country.</p>
+
+<h2>11. Changes</h2>
 <p>We may update this policy. The date at the top shows the latest version.</p>
 
-<h2>9. Contact</h2>
-<p>Email: <a href="mailto:esselsystem@gmail.com">esselsystem@gmail.com</a></p>
+<h2>12. Contact</h2>
+<p>Essel System · Email: <a href="mailto:esselsystem@gmail.com">esselsystem@gmail.com</a></p>
 
 <hr>
 
 <h1 id="tr">Gizlilik Politikası</h1>
-<p class="muted">Jacky Jewels · Son güncelleme: 17 Aralık 2026 · <a href="../terms/#tr">Kullanım Koşulları</a></p>
+<p class="muted">Jacky Jewels · Son güncelleme: 21 Aralık 2026 · <a href="../terms/#tr">Kullanım Koşulları</a></p>
 
-<p>Jacky Jewels bir blok bulmaca oyunudur. Hesap açmanı istemeyiz; adını, e-posta adresini ya da rehberini toplamayız.</p>
+<p>Jacky Jewels bir blok bulmaca oyunudur. Bu politika oyunun hangi verileri, neden kullandığını, kimlerin aldığını ve
+ne kadar saklandığını açıklar. Hesap açmanı istemeyiz; adını, e-posta adresini ya da rehberini toplamayız.</p>
+<p><b>Veri sorumlusu:</b> Essel System (bağımsız oyun geliştiricisi), Türkiye ·
+<a href="mailto:esselsystem@gmail.com">esselsystem@gmail.com</a></p>
 
 <h2>1. Cihazında saklanan veriler</h2>
-<p>İlerlemen (bölümler, yıldızlar, rekorlar, adadaki yapılar), ayarların (dil, titreşim) ve reklam sayaçları sadece
-cihazında saklanır, bize gönderilmez. Oyunu silersen bu veriler silinebilir.</p>
+<p>İlerlemen (bölümler, yıldızlar, altın, güçlendiriciler, rekorlar, adadaki yapılar, başarımlar, günlük görevler),
+ayarların (dil, ses, müzik, titreşim, az hareket, renk körü işaretleri, hatırlatıcılar) ve reklam sayaçları (son reklamın
+ne zaman gösterildiği) cihazında saklanır. Bir satın alma iki kez verilmesin diye cihaz, verilmiş satın almaların işlem
+kimliklerini de tutar; bu kimlikler cihazında kalır, bulut yedeğine girmez. Günlük hatırlatıcılar (bildirime izin
+verirsen) cihazında yerel olarak kurulur; bildirim sunucusu kullanılmaz. Mobil uygulamada oyun ilerlemen ayrıca
+sunucumuza otomatik yedeklenir (aşağıda "Bulut kayıt"). Oyunu silersen cihazındaki veriler silinebilir.</p>
 
 <h2>2. Reklamlar (Google AdMob)</h2>
 <p>Oyun Google AdMob ile reklam gösterir: isteğe bağlı ödüllü videolar ("+5 hamle", "Devam et") ve bazı bölümlerden
 sonra doğal molalarda tam ekran reklam. Banner reklam yoktur. Google, reklamı göstermek ve ölçmek için cihazının reklam
 kimliğini, IP adresini, yaklaşık konumunu ve reklam etkileşimlerini toplayabilir. Reklamlar genel kitleye uygun içerikle
-sınırlıdır.</p>
+("G" derecesi) sınırlıdır.</p>
 <ul>
 <li><b>İzin (AEA, Birleşik Krallık, İsviçre):</b> ilk açılışta Google'ın izin formu (UMP) çıkabilir. Tercihini
 Ayarlar → "Reklam gizlilik seçenekleri"nden istediğin zaman değiştirebilirsin.</li>
 <li><b>iOS:</b> oyun Uygulama İzleme Şeffaflığı izni ister; reddedersen reklamlar reklam kimliğinle kişiselleştirilmez.</li>
 <li><b>Android:</b> reklam kimliğini cihazının Google ayarlarından sıfırlayabilir ya da silebilirsin.</li>
 </ul>
+<p>Google verileri nasıl kullanır: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>
+· Google Gizlilik Politikası: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
 
 <h2>3. Uygulama içi satın alma (RevenueCat)</h2>
-<p>"Reklamları kaldır" tek seferlik bir satın almadır. Ödemeyi Apple App Store ya da Google Play alır; kart bilgini
-görmeyiz. Satın almayı doğrulamak ve yeni cihazda geri yüklemek için RevenueCat kullanırız; RevenueCat anonim bir
-kullanıcı kimliği, satın alma makbuzu ve temel cihaz bilgisi alır.</p>
+<p>Satın alabileceklerin: "Reklamları kaldır" (tek seferlik); bir kez sunulan başlangıç paketi (1.000 altın ve her
+güçlendiriciden 3); 500, 1.500 ve 4.000 altınlık altın paketleri. Altın ve güçlendiriciler yalnızca oyun içi öğelerdir.
+Ödemeyi tamamen Apple App Store ya da Google Play alır; kart bilgini görmeyiz. Satın almayı doğrulamak ve yeni cihazda
+geri yüklemek için RevenueCat kullanırız; RevenueCat rastgele bir uygulama kullanıcı kimliği (adın ya da e-postan değil),
+satın alma makbuzu ve temel cihaz bilgisi alır. RevenueCat gizlilik politikası:
+<a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a></p>
 
-<h2>4. Analitik</h2>
-<p>Mobil uygulama, anonim kullanım istatistikleri için Google Analytics for Firebase kullanır (örneğin başlanan ve
-bitirilen bölümler, skorlar, hangi özelliklerin kullanıldığı ve hata metni ile kod konumunu içeren hata raporları) ve
-temel cihaz bilgisi alır (cihaz modeli, işletim sistemi sürümü, ülke, uygulama sürümü). Bu, hataları düzeltmemize ve
-oyunu geliştirmemize yardım eder. Uygulama çökerse Firebase Crashlytics anonim bir çökme raporu gönderir (hata yığını,
-cihaz modeli, işletim sistemi ve uygulama sürümü) ki çökmeyi düzeltebilelim. Analitik için reklam kimliği (iOS'ta IDFA, Android reklam kimliği) <b>toplanmaz</b>
-ve analitik verisi reklam kişiselleştirmesinde kullanılmaz. Adını, e-posta adresini ya da başka bir kişisel bilgini
-asla göndermeyiz. Web sürümü analitik kullanmaz.
+<h2>4. Analitik, çökme raporu ve uzaktan ayarlar (Firebase)</h2>
+<p>Mobil uygulama, Google Analytics for Firebase ile <b>takma adlı</b> (kimliğine değil, rastgele bir uygulama örneği
+kimliğine bağlı) kullanım istatistikleri toplar (iOS'ta Firebase satıcı kimliğini, IDFV, de kullanabilir). Örnekler:
+başlanan ve bitirilen bölümler, skorlar, hangi özelliklerin kullanıldığı ve hata metni ile kod konumunu içeren hata
+raporları; ayrıca temel cihaz bilgisi (cihaz modeli, işletim sistemi sürümü, ülke, uygulama sürümü). Bu, hataları
+düzeltmemize ve oyunu geliştirmemize yardım eder. Uygulama çökerse Firebase Crashlytics takma adlı bir çökme raporu
+gönderir (hata yığını, cihaz modeli, işletim sistemi ve uygulama sürümü, bir Crashlytics kurulum kimliği) ki çökmeyi
+düzeltebilelim. Firebase Remote Config, oyunu güncelleme yapmadan dengeleyebilmemiz için oyun ayar sayılarını (ör. fiyatlar,
+ödüller, reklam aralığı) indirir; bunun için bir Firebase Installations kimliği ve temel uygulama bilgisi gönderir.
+Analitik için reklam kimliği (iOS'ta IDFA, Android reklam kimliği) <b>toplanmaz</b> ve analitik verisi reklam
+kişiselleştirmesinde kullanılmaz. Adını, e-posta adresini ya da seni doğrudan tanıtan başka bir bilgiyi asla göndermeyiz.
+Web sürümü analitik kullanmaz.
 Google Gizlilik Politikası: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
 
-<h2>5. Haftalık lig</h2>
-<p>Mobil uygulamada isteğe bağlı bir haftalık lig vardır; en çok 30 oyuncuyla yarışırsın. Lige katılırsan oyun lig
-sunucumuza (Cloudflare Worker ve Cloudflare D1 veritabanı) şunları gönderir: cihazında üretilen <b>rastgele bir kimlik</b>
-(reklam kimliğine, bir hesaba ya da telefon numarasına bağlı değildir), oyunun hazır kelime listesinden seçtiğin <b>takma ad</b> (bir sıfat ve bir isim; kendin yazamazsın), oyunun hazır
-resimlerinden seçtiğin <b>avatar</b> ve <b>lig puanların</b>. Takma adın, avatarın ve puanların grubundaki diğer
-oyunculara <b>açık</b> olarak görünür. Fotoğraf, e-posta adresi ya da rehber bilgisi toplanmaz, serbest yazı gönderilmez. Başka bir oyuncunun satırına dokunarak onu gizleyebilir ya da takma adını bildirebilirsin; bildirimle sadece o oyuncunun anonim lig kodu gönderilir. Üç oyuncunun bildirdiği takma ad sıfırlanır ve kilitlenir. Kötüye kullanım bildirimi: esselsystem@gmail.com. Lig, web portalı sürümlerinde yoktur.
+<h2>5. Lig (günlük yarış, haftalık lig, ülkeler)</h2>
+<p>Mobil uygulamada isteğe bağlı bir lig vardır: 10 kişilik grupta <b>günlük yarış</b> (her gün yeni grup), en çok 30
+kişilik grupta <b>haftalık lig</b> ve <b>ülke sıralaması</b>. Lige katılırsan oyun lig sunucumuza (Cloudflare Worker ve
+Cloudflare D1 veritabanı) şunları gönderir: cihazında üretilen <b>rastgele bir kimlik</b> (reklam kimliğine, bir hesaba ya
+da telefon numarasına bağlı değildir), oyunun hazır kelime listesinden seçtiğin <b>takma ad</b> (bir sıfat ve bir isim;
+kendin yazamazsın), oyunun hazır resimlerinden seçtiğin <b>avatar</b> ve <b>lig puanların</b>. Takma adın, avatarın ve
+puanların gruplarındaki diğer oyunculara <b>açık</b> olarak görünür. Fotoğraf, e-posta adresi ya da rehber bilgisi
+toplanmaz, serbest yazı gönderilmez. Başka bir oyuncunun satırına dokunarak onu gizleyebilir ya da takma adını
+bildirebilirsin; bildirimle sadece o oyuncunun anonim lig kodu gönderilir. Üç oyuncunun bildirdiği takma ad sıfırlanır ve
+kilitlenir. Kötüye kullanım bildirimi: esselsystem@gmail.com. Lig, web portalı sürümlerinde yoktur.
 Cloudflare Gizlilik Politikası: <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></p>
 <p>Bayrak: ligde takma adının yanında cihazının bölge ayarından alınan bir <b>ülke bayrağı</b> görünür (ör. "tr-TR" →
 Türkiye). Sadece iki harfli ülke kodu gönderilir ve diğer oyunculara <b>açıktır</b> (günlük yarış, haftalık lig ve ülke
-sıralaması). Konumun ve IP adresin kullanılmaz. Bayrağı lig profilinden ("Bayrağımı göster") kapatabilirsin.</p>
+sıralaması). Konumunu kullanmayız ve lig IP adresini saklamaz (sunucuyu çalıştıran Cloudflare, hizmeti sunmak ve korumak
+için teknik kayıtlarında görebilir). Bayrağı lig profilinden ("Bayrağımı göster") kapatabilirsin.</p>
 
 <h3>Bulut kayıt</h3>
 <p>Telefonunu değiştirirsen ya da sıfırlarsan ilerlemen kaybolmasın diye mobil uygulama <b>oyun ilerlemeni</b> (bölümler,
 yıldızlar, altın, adalar, başarımlar, ses/müzik gibi ayarlar, lig takma adın ve avatarın) aynı Cloudflare sunucusuna, sunucunun
-ürettiği <b>8 karakterlik rastgele bir kodla</b> yedekler. Hesap yoktur; ad, e-posta ya da telefon numarası gönderilmez.
+ürettiği <b>8 karakterlik rastgele bir kodla</b> otomatik yedekler. Hesap yoktur; ad, e-posta ya da telefon numarası gönderilmez.
 Cihazın rastgele bir gizli anahtar tutar; sunucu yalnızca onun özetini saklar. Kodunu bilen herkes o ilerlemeyi başka bir
 cihaza yükleyebilir, bu yüzden kodu kimseyle paylaşma. Kodla geri yükleme, kodu yeni cihaza taşır. Satın almalar yedeğe girmez
 ("Satın alımları geri yükle"yi kullan). Kötüye kullanımı sınırlamak için sunucu IP adresinin geri çevrilemez özetini en çok
 24 saat tutar. Yedeğini silmek için oyunda Ayarlar &gt; "Bulut kaydını sil"e dokun (otomatik yedekleme de kapanır) ya da kodunla birlikte esselsystem@gmail.com adresine yaz. Web portalı sürümlerinde yoktur.</p>
 
-<h2>6. Çocuklar</h2>
-<p>Oyun 13 yaş altı çocuklara yönelik değildir; 13 yaş altından bilerek kişisel veri toplamayız.</p>
+<h2>6. İşleme amaçları ve hukuki sebepler</h2>
+<ul>
+<li><b>Sözleşmenin ifası</b> (istediğin oyunu sunmak): lig, bulut kayıt, satın almalar ve geri yüklenmeleri.</li>
+<li><b>Meşru menfaat</b> (kararlı, güvenli ve çalışan bir oyun): çökme raporları, kötüye kullanım ve dolandırıcılığın
+önlenmesi, temel analitik ve uzaktan ayarlar.</li>
+<li><b>Açık rıza</b>: kişiselleştirilmiş reklam ve izleme (Google UMP izin formu; iOS'ta Uygulama İzleme Şeffaflığı).
+Rızanı istediğin zaman Ayarlar → "Reklam gizlilik seçenekleri"nden ya da cihaz ayarlarından geri alabilirsin.</li>
+</ul>
 
-<h2>7. Hakların</h2>
-<p>KVKK ve GDPR gibi yasalar kapsamında verilerine erişme, düzeltme ve silme hakkın olabilir. Yukarıdaki lig verisi
-dışında sunucularımızda kişisel veri tutmayız; diğer isteklerin çoğu yukarıdaki hizmetler üzerinden ya da oyunu silerek
-karşılanır. Lig verini sildirmek için lig takma adınla bize e-posta gönder. Bize her zaman yazabilirsin.</p>
+<h2>7. Alıcılar ve yurt dışına aktarım</h2>
+<p>Verileri yalnızca yukarıda adı geçen hizmet sağlayıcılarla paylaşırız: Google (AdMob, Firebase), Cloudflare (lig ve
+bulut kayıt sunucusu) ve RevenueCat (satın almalar); ayrıca uygulama mağazası ve ödeme aracısı olarak Apple ve Google.
+Sunucuları ABD ve Avrupa Birliği dahil birçok ülkededir; bu yüzden verilerin Türkiye ya da AEA dışına aktarılabilir. Bu
+aktarımlar, KVKK 9. madde ve GDPR uyarınca sağlayıcıların standart sözleşme maddelerine dayanır.</p>
 
-<h2>8. İletişim</h2>
-<p>E-posta: <a href="mailto:esselsystem@gmail.com">esselsystem@gmail.com</a></p>
+<h2>8. Saklama süreleri</h2>
+<ul>
+<li>Cihazındaki veriler: oyunu ya da verilerini silene kadar.</li>
+<li>Bulut yedek: sen silene (Ayarlar → "Bulut kaydını sil") ya da silmemizi isteyene kadar.</li>
+<li>IP adresi özeti (bulut kayıt kötüye kullanım sınırı): en çok 24 saat.</li>
+<li>Analitik (Firebase): en çok 14 ay.</li>
+<li>Çökme raporları (Crashlytics): 90 gün.</li>
+<li>Lig profili ve sonuçları: oynadığın sürece tutulur; istersen silinir.</li>
+</ul>
+
+<h2>9. Çocuklar</h2>
+<p>Oyunun uygulama mağazalarındaki yaş derecesi 4+'tır; bu bir içerik derecesidir (şiddet vb. içerik yoktur). Oyun genel
+kitle için yapılmıştır; 13 yaş altı çocuklar için tasarlanmamıştır ve onlara yönelik değildir. Reklamlar genel kitleye
+uygun içerikle ("G") sınırlıdır. 13 yaş altından bilerek kişisel veri toplamayız. Ebeveynsen ve çocuğunun kişisel veri
+verdiğini düşünüyorsan bize yaz; silinmesine yardım ederiz.</p>
+
+<h2>10. Hakların</h2>
+<p>Yaşadığın yere göre (ör. GDPR ya da KVKK kapsamında) verilerine erişme, düzeltme, silme, işlenmesine itiraz etme,
+taşınabilir biçimde alma ve rızanı istediğin zaman geri alma hakkın vardır. Sunucularımızdaki verilerin çoğu bulut yedeğin
+ve lig profilindir. Bulut yedeğini silmek için Ayarlar → "Bulut kaydını sil"i kullan. Lig verini sildirmek için oyunda Ayarlar → "Destek"e dokunup e-postayı gönder: e-postada anonim lig kodun bulunur,
+böylece profilini bulup sileriz. Reklam, analitik ya da satın almayla ilgili
+isteklerini yukarıdaki sağlayıcılara da iletebilirsin. Ayrıca bir denetim makamına şikâyet hakkın vardır: Türkiye'de
+Kişisel Verileri Koruma Kurulu; AB'de kendi ülkenin veri koruma otoritesi.</p>
+
+<h2>11. Değişiklikler</h2>
+<p>Bu politikayı güncelleyebiliriz. En üstteki tarih en güncel sürümü gösterir.</p>
+
+<h2>12. İletişim</h2>
+<p>Essel System · E-posta: <a href="mailto:esselsystem@gmail.com">esselsystem@gmail.com</a></p>
 </body>
 </html>
