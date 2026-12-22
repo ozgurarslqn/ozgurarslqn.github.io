@@ -15,8 +15,8 @@ a{color:#1d4fa8}.muted{color:#5a6380;font-size:.92em}hr{border:0;border-top:1px 
 <p class="muted">Jacky Jewels · Last updated: 21 December 2026 · <a href="#tr">Türkçe</a> · <a href="../terms/">Terms of Use</a></p>
 
 <p>Jacky Jewels ("the game", "we") is a block puzzle game. This policy explains what data the game uses, why, who
-receives it and how long it is kept. We do not ask you to create an account and we do not collect your name, email
-address or contacts.</p>
+receives it and how long it is kept. We do not ask you to create an account and we do not collect your real name, email
+address or contacts (for the display name of a game account in the league, see section 5).</p>
 <p><b>Data controller:</b> Essel System (independent game developer), Türkiye ·
 <a href="mailto:esselsystem@gmail.com">esselsystem@gmail.com</a></p>
 
@@ -60,7 +60,7 @@ the game. If the app crashes, Firebase Crashlytics sends a pseudonymous crash re
 app version, a Crashlytics installation ID) so we can fix the crash. Firebase Remote Config downloads game tuning numbers
 (for example prices, rewards and ad spacing) so we can balance the game without an update; to do this it sends a Firebase
 Installations ID and basic app information. The advertising ID (IDFA on iOS, Android advertising ID) is <b>not</b>
-collected for analytics, and analytics data is not used for ad personalisation. We never send your name, email address
+collected for analytics, and analytics data is not used for ad personalisation. Analytics never receives your name, email address
 or any other directly identifying information. The web version does not use analytics.
 Google Privacy Policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
 
@@ -69,11 +69,13 @@ Google Privacy Policy: <a href="https://policies.google.com/privacy">policies.go
 <b>weekly league</b> in a group of up to 30 players, and a <b>country ranking</b>. If you join, the game sends the
 following to our league server (a Cloudflare Worker with a Cloudflare D1 database): a <b>random ID</b> created on your
 device (not linked to your advertising ID, account or phone number), the <b>nickname</b> you pick from the game's
-built-in word list (an adjective and a name; you cannot type your own), the <b>avatar</b> you pick from the game's
-built-in pictures, and your <b>league points</b>. Your nickname, avatar and points are <b>public</b> to the other players
-in your groups. No photo, email address or contact is collected, and no free text is sent. You can tap another player's
+built-in word list (an adjective and a name; you cannot type your own), if you are signed in to Game Center or Google
+Play Games the <b>display name</b> of that game account (not its ID; the game asks you first and sends it only if you say yes; it is
+shown instead of the nickname; when you turn it off in the league profile, "Show my account name", it is deleted from our server), the <b>avatar</b> you pick from the game's
+built-in pictures, and your <b>league points</b>. Your nickname or account name, avatar and points are <b>public</b> to the other players
+in your groups. No photo, email address or contact is collected. You can tap another player's
 row to hide that player or report the nickname; a report sends only the reported player's anonymous league code. A
-nickname reported by three players is reset and locked. Abuse reports: esselsystem@gmail.com. The league is not available
+name reported by three players is removed, replaced with a default nickname and locked. Abuse reports: esselsystem@gmail.com. The league is not available
 in the web portal versions. Cloudflare Privacy Policy:
 <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></p>
 <p>Country: your league points count for the country in your device's region setting (for example "tr-TR" → Turkey). Only
@@ -145,7 +147,7 @@ protection authority of your country.</p>
 <p class="muted">Jacky Jewels · Son güncelleme: 21 Aralık 2026 · <a href="../terms/#tr">Kullanım Koşulları</a></p>
 
 <p>Jacky Jewels bir blok bulmaca oyunudur. Bu politika oyunun hangi verileri, neden kullandığını, kimlerin aldığını ve
-ne kadar saklandığını açıklar. Hesap açmanı istemeyiz; adını, e-posta adresini ya da rehberini toplamayız.</p>
+ne kadar saklandığını açıklar. Hesap açmanı istemeyiz; gerçek adını, e-posta adresini ya da rehberini toplamayız (ligde oyun hesabının görünen adı için 5. maddeye bak).</p>
 <p><b>Veri sorumlusu:</b> Essel System (bağımsız oyun geliştiricisi), Türkiye ·
 <a href="mailto:esselsystem@gmail.com">esselsystem@gmail.com</a></p>
 
@@ -189,7 +191,7 @@ gönderir (hata yığını, cihaz modeli, işletim sistemi ve uygulama sürümü
 düzeltebilelim. Firebase Remote Config, oyunu güncelleme yapmadan dengeleyebilmemiz için oyun ayar sayılarını (ör. fiyatlar,
 ödüller, reklam aralığı) indirir; bunun için bir Firebase Installations kimliği ve temel uygulama bilgisi gönderir.
 Analitik için reklam kimliği (iOS'ta IDFA, Android reklam kimliği) <b>toplanmaz</b> ve analitik verisi reklam
-kişiselleştirmesinde kullanılmaz. Adını, e-posta adresini ya da seni doğrudan tanıtan başka bir bilgiyi asla göndermeyiz.
+kişiselleştirmesinde kullanılmaz. Analitiğe adın, e-posta adresin ya da seni doğrudan tanıtan başka bir bilgi asla gitmez.
 Web sürümü analitik kullanmaz.
 Google Gizlilik Politikası: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
 
@@ -198,11 +200,13 @@ Google Gizlilik Politikası: <a href="https://policies.google.com/privacy">polic
 kişilik grupta <b>haftalık lig</b> ve <b>ülke sıralaması</b>. Lige katılırsan oyun lig sunucumuza (Cloudflare Worker ve
 Cloudflare D1 veritabanı) şunları gönderir: cihazında üretilen <b>rastgele bir kimlik</b> (reklam kimliğine, bir hesaba ya
 da telefon numarasına bağlı değildir), oyunun hazır kelime listesinden seçtiğin <b>takma ad</b> (bir sıfat ve bir isim;
-kendin yazamazsın), oyunun hazır resimlerinden seçtiğin <b>avatar</b> ve <b>lig puanların</b>. Takma adın, avatarın ve
+kendin yazamazsın), Game Center ya da Google Play Games'e giriş yaptıysan o oyun hesabının <b>görünen adı</b> (hesap
+kimliği değil; oyun önce sorar, sadece "evet" dersen gönderilir ve takma adın yerine görünür; lig profilindeki "Hesap adımla
+görün"ü kapatınca sunucumuzdan silinir), oyunun hazır resimlerinden seçtiğin <b>avatar</b> ve <b>lig puanların</b>. Takma adın ya da hesap adın, avatarın ve
 puanların gruplarındaki diğer oyunculara <b>açık</b> olarak görünür. Fotoğraf, e-posta adresi ya da rehber bilgisi
-toplanmaz, serbest yazı gönderilmez. Başka bir oyuncunun satırına dokunarak onu gizleyebilir ya da takma adını
-bildirebilirsin; bildirimle sadece o oyuncunun anonim lig kodu gönderilir. Üç oyuncunun bildirdiği takma ad sıfırlanır ve
-kilitlenir. Kötüye kullanım bildirimi: esselsystem@gmail.com. Lig, web portalı sürümlerinde yoktur.
+toplanmaz. Başka bir oyuncunun satırına dokunarak onu gizleyebilir ya da takma adını
+bildirebilirsin; bildirimle sadece o oyuncunun anonim lig kodu gönderilir. Üç oyuncunun bildirdiği ad kaldırılır,
+yerine hazır bir takma ad gelir ve kilitlenir. Kötüye kullanım bildirimi: esselsystem@gmail.com. Lig, web portalı sürümlerinde yoktur.
 Cloudflare Gizlilik Politikası: <a href="https://www.cloudflare.com/privacypolicy/">cloudflare.com/privacypolicy</a></p>
 <p>Ülke: lig puanların cihazının bölge ayarındaki ülkeye sayılır (ör. "tr-TR" → Türkiye). Sadece iki harfli ülke kodu
 gönderilir. <b>Ülke bayrağın</b> takma adının yanında yalnızca göstermeyi seçtiğin gün (isteğe bağlı reklam izleyince)
